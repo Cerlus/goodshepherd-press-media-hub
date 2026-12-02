@@ -74,6 +74,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .pills { display: flex; flex-wrap: wrap; gap: 10px; }
 .pill { padding: 8px 14px; border-radius: 999px; background: #f4ead6; color: #2e2620; font-weight: 700; font-size: 14px; box-shadow: 0 3px 0 rgba(0, 0, 0, .25); }
 .pill.gold { background: var(--gold); }
+a.pill { text-decoration: none; }
+a.pill:hover { filter: brightness(1.08); }
 .pill.dark { background: var(--night); color: #fffaf0; }
 
 .strip-wrap { background: var(--band-1, transparent); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); position: relative; z-index: 1; height: 0; }
