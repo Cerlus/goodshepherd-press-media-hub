@@ -2,7 +2,7 @@
 
 Public press kit for *Good Shepherd* by ArchiusDev: a cozy shepherd sim by day and a dungeon-crawler deckbuilder by night, told by a narrator. Target: Steam Sheep Fest, Feb 4–8 2027.
 
-Live: https://cerlus.github.io/goodshepherd-press-media-hub/
+Live: https://archiusdev.com/goodshepherd-press-media-hub/
 
 ## Setup
 Settings → Pages → Source: **GitHub Actions**. The workflow deploys every push to `main` and builds `assets/press-kit/goodshepherd-press-kit.zip`.
@@ -17,4 +17,4 @@ Settings → Pages → Source: **GitHub Actions**. The workflow deploys every pu
 ## Look
 The page background follows the day: the `data-bg` attribute on `<html>` picks the palette (`dusk` = Day to Night; also `night`, `meadow`, `wool`, `paper`).
 
-Press contact: press@archiusdev.com · https://linktr.ee/archiusdev
+Press contact: press@archiusdev.com · https://archiusdev.com/

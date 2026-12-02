@@ -12,16 +12,16 @@ _Last updated: 2026-11-24_
 - **Genre:** Cozy first-person shepherd sim + roguelite deckbuilder dungeon crawl, told by a narrator
 - **Engine:** Godot 4
 - **Platforms:** PC (Steam); Windows first *(confirm macOS/Linux)*
-- **Status:** In development. Steam "Coming Soon" page planned for late December 2026
-- **Target event:** Steam **Sheep Fest**, February 4–8, 2027 (demo + Coming Soon page)
-- **Demo:** planned for Sheep Fest; Steam Next Fest (Feb 22 – Mar 1, 2027) is the natural follow-on
+- **Status:** In development. Coming Soon on Steam: https://store.steampowered.com/app/5638450/Good_Shepherd/
+- **Target event:** Steam **Sheep Fest**, February 4–8, 2027 (demo or playtest)
+- **Demo:** a demo or playtest planned for Sheep Fest; Steam Next Fest (Feb 22 – Mar 1, 2027) is the natural follow-on
 - **Release:** TBA
 - **Price:** TBA
 - **Input:** Mouse and keyboard, or controller (prompts for Xbox, PlayStation and Nintendo pads); hardware testing in progress
 - **Languages:** English (narration + subtitles); Steam page text in 13 languages
 - **Structure:** five lands of five nights each, each ending in a boss (the first is built)
 - **Press contact:** press@archiusdev.com
-- **Socials:** https://linktr.ee/archiusdev
+- **Socials:** https://archiusdev.com/
 
 ## The hook, one line
 Tend the flock by day. Go after the one by night.
