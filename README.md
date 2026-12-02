@@ -17,4 +17,4 @@ Settings → Pages → Source: **GitHub Actions**. The workflow deploys every pu
 ## Look
 The page background follows the day: the `data-bg` attribute on `<html>` picks the palette (`dusk` = Day to Night; also `night`, `meadow`, `wool`, `paper`).
 
-Press contact: needle-blares.0m@icloud.com · https://linktr.ee/archiusdev
+Press contact: press@archiusdev.com · https://linktr.ee/archiusdev

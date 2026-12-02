@@ -20,7 +20,7 @@ _Last updated: 2026-11-24_
 - **Input:** Mouse and keyboard, or controller (prompts for Xbox, PlayStation and Nintendo pads); hardware testing in progress
 - **Languages:** English (narration + subtitles); Steam page text in 13 languages
 - **Structure:** five lands of five nights each, each ending in a boss (the first is built)
-- **Press contact:** needle-blares.0m@icloud.com
+- **Press contact:** press@archiusdev.com
 - **Socials:** https://linktr.ee/archiusdev
 
 ## The hook, one line
