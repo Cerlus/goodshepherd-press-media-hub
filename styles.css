@@ -195,3 +195,11 @@ footer a { color: var(--lamp); }
 .viewer .v-close { position: absolute; top: 14px; right: 14px; }
 .viewer.single .v-prev, .viewer.single .v-next { visibility: hidden; }
 @media (max-width: 700px) { .viewer { padding: 8px; gap: 2px; } .viewer button { width: 38px; height: 38px; font-size: 24px; } }
+
+/* Phones: every link and button gets a 44px tap target without changing the look. */
+@media (max-width:800px){
+  .nav .shell>a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+  small a{padding-inline:8px;margin-inline:-4px}
+  .btn,.pill,.copy-btn,.mini{display:inline-flex;align-items:center;min-height:44px}
+  figcaption a,small a,.fine a,p>a:not(.btn):not(.pill){padding-block:13px}
+}
