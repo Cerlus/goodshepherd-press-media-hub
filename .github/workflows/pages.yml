@@ -25,6 +25,8 @@ jobs:
           mkdir -p assets/press-kit
           rm -f assets/press-kit/goodshepherd-press-kit.zip
           zip -r -q assets/press-kit/goodshepherd-press-kit.zip assets/branding assets/cards assets/screenshots assets/video assets/fonts/*OFL.txt FACT_SHEET.md -x "assets/screenshots/thumbs/*"
+      - name: Keep repo notes off the live site
+        run: rm -rf README.md tools lab .github
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
